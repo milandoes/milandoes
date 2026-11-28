@@ -126,7 +126,7 @@ Active research into wireless indoor localization and antenna systems — explor
 
 | Stack | Scale | Impact |
 |---|---|---|
-| ESP32, RF hardware, microstrip patch antennas | Active research | Investigating GPS-independent indoor positioning (RSSI / TDOA / AOA / UWB) |
+| ESP32, RF hardware, microstrip patch antennas | Active research | Investigating GPS-independent indoor positioning based on RSSI  |
 
 </details>
 
